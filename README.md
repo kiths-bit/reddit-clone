@@ -4,7 +4,7 @@ A Reddit-style homepage built with **plain HTML, CSS and JavaScript** (no framew
 
 ## Run it
 Keep all files in the same folder and open `index.html` in a browser (the page needs `style.css` and `script.js` next to it). Or serve it: `python3 -m http.server` then visit `http://localhost:8000`.
-Live demo (GitHub Pages): _add your link here_
+Live demo (GitHub Pages):`https://kiths-bit.github.io/reddit-clone/`
 
 ## Features
 - Reddit layout: sticky top bar with search, community sidebar, feed, "Home" info card; responsive (sidebars hide on small screens)
